@@ -1,0 +1,23 @@
+# Raw and processed thermal imaging data
+/data/
+
+# Computational logs
+/logs/
+
+# Large data files
+*.zip
+*.tif
+*.tiff
+*.MIR
+*.npy
+*.npz
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
